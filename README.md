@@ -2,6 +2,8 @@
 
 This Express application manages user records in MongoDB. Its Handlebars views let an administrator browse, search, add and edit records and see their status and usage counts.
 
+For scripture texts, use the [public API directory and playground](https://vedicscriptures.github.io/) or go directly to the [Bhagavad Gita reader and endpoints](https://vedicscriptures.github.io/docs/bhagavad-gita/).
+
 ## Application layout
 
 | Path | Purpose |
